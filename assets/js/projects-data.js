@@ -222,7 +222,7 @@ window.PORTFOLIO_PROJECTS = [
         id: "coco-ssd",
         number: "06",
         category: "Web Development",
-        title: "COCO-SSD Web Application",
+        title: "Vision Ai Web Application",
         short: "A browser-based object detection demonstration.",
         description: "A web application project exploring in-browser object detection using the COCO-SSD model.",
         tools: [
@@ -252,7 +252,7 @@ window.PORTFOLIO_PROJECTS = [
             ["Live demo", "Not supplied"]
         ],
         dataset: "Dataset source, license, and coverage must be documented before publishing analytical findings.",
-        website: "",
+        website: "https://object-detection-web-application.vercel.app/",
         relatedLink: "",
         repo: "",
         dashboard: ""
