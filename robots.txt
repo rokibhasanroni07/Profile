@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rokibhasanroni.vercel.app/sitemap.xml
